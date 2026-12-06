@@ -1,22 +1,20 @@
-### ¡Hola! 👋
+# Hi, I'm Ferran Suils
 
-# Soy Ferran Suils
+[![Profile views](https://komarev.com/ghpvc/?username=FerranSuils&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/FerranSuils)
+[![Followers](https://img.shields.io/github/followers/FerranSuils?label=Followers&style=social)](https://github.com/FerranSuils?tab=followers)
 
-[![Visitas al perfil](https://komarev.com/ghpvc/?username=FerranSuils&label=Visitas%20al%20perfil&color=0e75b6&style=flat)](https://github.com/FerranSuils)
-[![Seguidores](https://img.shields.io/github/followers/FerranSuils?label=Seguidores&style=social)](https://github.com/FerranSuils?tab=followers)
+**Senior Software Developer.** I build open-source projects — libraries, Raspberry Pi self-hosting, and tools in Python, TypeScript, JavaScript, and Shell. On GitHub I'm [FerranSuils](https://github.com/FerranSuils).
 
-**Senior Software Developer.** Desarrollo proyectos de código abierto — bibliotecas, autohospedaje en Raspberry Pi y herramientas en Python, TypeScript, JavaScript y Shell. En GitHub estoy como [FerranSuils](https://github.com/FerranSuils).
+## About me
 
-## Sobre mí
-
-- 🔭 **Ahora mismo:** Senior Software Developer
-- 🌱 **Me interesa:** autohospedaje y redes en Raspberry Pi, iconografía y front-end, voz e IA en local, y gestión remota
-- 📫 **Cómo contactarme:** [ferran@suils.es](mailto:ferran@suils.es) · [ferran.suils.es](https://ferran.suils.es)
-- ⚡ **Disponible para nuevas oportunidades** (marcado así en GitHub)
+- **Currently:** Senior Software Developer
+- **Interests:** Raspberry Pi self-hosting and networking, iconography and front-end, local voice and AI, and remote management
+- **Contact:** [ferran@suils.es](mailto:ferran@suils.es) · [ferran.suils.es](https://ferran.suils.es)
+- **Open to new opportunities** (as marked on GitHub)
 
 ## Tech stack
 
-El stack está inferido de los lenguajes de mis repositorios propios (no de forks):
+The stack is inferred from the languages used in my own repositories (not forks):
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -27,23 +25,23 @@ El stack está inferido de los lenguajes de mis repositorios propios (no de fork
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## Proyectos propios
+## Projects
 
-- **[iconkit](https://github.com/FerranSuils/iconkit)** — IconKit: más de 3000 iconos vectoriales monocromo (outline y solid), con una sola fuente de verdad y exportación a varios stacks. Catálogo en línea: [iconkit.suils.es](https://iconkit.suils.es)
-- **[rpi4-hide-traffic](https://github.com/FerranSuils/rpi4-hide-traffic)** — Punto de acceso WiFi en una Raspberry Pi 4 que enruta el tráfico de los dispositivos conectados por Tor, sin tocar el router del ISP
+- **[iconkit](https://github.com/FerranSuils/iconkit)** — IconKit: 3,000+ monochrome vector icons (outline and solid), with a single source of truth and exports for multiple stacks. Online catalog: [iconkit.suils.es](https://iconkit.suils.es)
+- **[rpi4-hide-traffic](https://github.com/FerranSuils/rpi4-hide-traffic)** — A Wi-Fi access point on a Raspberry Pi 4 that routes connected devices' traffic through Tor, without touching the ISP router
 
 ## Open source
 
-### Forks destacados
+### Featured forks
 
-Proyectos ajenos que tengo fijados en el perfil (son forks, no implican una PR enviada al original):
+Upstream projects I have pinned on my profile (these are forks and do not imply a pull request to the original):
 
-- [MeshCentral](https://github.com/FerranSuils/MeshCentral) — fork de [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral): monitorización y gestión remota web
-- [VoiceStudio](https://github.com/FerranSuils/VoiceStudio) — fork de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): clonación de voz, doblaje y transcripción en local
-- [jarvis-cli](https://github.com/FerranSuils/jarvis-cli) — fork de [viamus/jarvis-cli](https://github.com/viamus/jarvis-cli): middleware de voz para Claude Code
-- [rea](https://github.com/FerranSuils/rea) — fork de [morluto/rea](https://github.com/morluto/rea): ingeniería inversa asistida por agentes
+- [MeshCentral](https://github.com/FerranSuils/MeshCentral) — fork of [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral): web-based remote monitoring and management
+- [VoiceStudio](https://github.com/FerranSuils/VoiceStudio) — fork of [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): local voice cloning, dubbing, and transcription
+- [jarvis-cli](https://github.com/FerranSuils/jarvis-cli) — fork of [viamus/jarvis-cli](https://github.com/viamus/jarvis-cli): voice middleware for Claude Code
+- [rea](https://github.com/FerranSuils/rea) — fork of [morluto/rea](https://github.com/morluto/rea): agent-assisted reverse engineering
 
-## Cómo encontrarme
+## Find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-FerranSuils-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FerranSuils)
 [![Web](https://img.shields.io/badge/Web-ferran.suils.es-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ferran.suils.es)
