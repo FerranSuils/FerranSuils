@@ -8,9 +8,18 @@
 ## About me
 
 - **Currently:** Senior Software Developer
+- **Company:** [Nordic Byte LTD](https://nordicbyte.co.uk/)
 - **Interests:** Raspberry Pi self-hosting and networking, iconography and front-end, local voice and AI, and remote management
 - **Contact:** [ferran@suils.es](mailto:ferran@suils.es) · [ferran.suils.es](https://ferran.suils.es)
 - **Open to new opportunities** (as marked on GitHub)
+
+## Nordic Byte LTD
+
+My company, [Nordic Byte LTD](https://nordicbyte.co.uk/), is a UK software firm that builds and maintains the applications small companies depend on — typically businesses of 5 to 50 people with one critical system, such as an ERP, an intranet, a booking system, or a bespoke web app. It offers custom software development, data processing and analytics, cloud integration on AWS, Azure or Google Cloud, AI solutions, IoT development, and operational web applications (customer portals, booking and ordering front ends). Work is scoped in a written proposal within 48 hours, in the client's existing language and database. Nordic Byte also ships its own products, including an IoT platform, a browser-based image editor, and a personal-finance app.
+
+## Private work
+
+Alongside the public repositories on this profile, I maintain 100 private repositories. Most of that work is custom software, web and mobile apps, APIs, IoT, AI tooling, and operations — including product and infrastructure work for Nordic Byte. The main languages are Python, TypeScript, JavaScript, Dart and PHP, with additional use of Java, Go, Swift, C, C# and Shell.
 
 ## Tech stack
 
@@ -45,5 +54,6 @@ Upstream projects I have pinned on my profile (these are forks and do not imply 
 
 [![GitHub](https://img.shields.io/badge/GitHub-FerranSuils-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FerranSuils)
 [![Web](https://img.shields.io/badge/Web-ferran.suils.es-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ferran.suils.es)
+[![Nordic Byte](https://img.shields.io/badge/Nordic%20Byte-nordicbyte.co.uk-1B3A4B?style=for-the-badge)](https://nordicbyte.co.uk/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ferran%20Suils-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ferran-suils-mora/)
 [![Email](https://img.shields.io/badge/Email-ferran%40suils.es-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferran@suils.es)
