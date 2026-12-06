@@ -15,7 +15,28 @@
 
 ## Nordic Byte LTD
 
-My company, [Nordic Byte LTD](https://nordicbyte.co.uk/), is a UK software firm that builds and maintains the applications small companies depend on — typically businesses of 5 to 50 people with one critical system, such as an ERP, an intranet, a booking system, or a bespoke web app. It offers custom software development, data processing and analytics, cloud integration on AWS, Azure or Google Cloud, AI solutions, IoT development, and operational web applications (customer portals, booking and ordering front ends). Work is scoped in a written proposal within 48 hours, in the client's existing language and database. Nordic Byte also ships its own products, including an IoT platform, a browser-based image editor, and a personal-finance app.
+My company, [Nordic Byte LTD](https://nordicbyte.co.uk/), is a UK software firm that builds and maintains the applications small companies depend on — typically businesses of 5 to 50 people with one critical system, such as an ERP, an intranet, a booking system, or a bespoke web app. It offers custom software development, data processing and analytics, cloud integration on AWS, Azure or Google Cloud, AI solutions, IoT development, and operational web applications (customer portals, booking and ordering front ends). Work is scoped in a written proposal within 48 hours, in the client's existing language and database. Nordic Byte also ships its own products:
+
+### Products
+
+- **[Team Calendar](https://calendar.nordicbyte.co.uk/)** — Shift rotas, clock-in and staff management for companies that work in shifts: pharmacies, shops, clinics, restaurants.
+- **[Nordic Byte Ledger](https://ledger.nordicbyte.co.uk/en/)** — Double-entry accounting for a UK Ltd and a Spanish SL in one place, each with its own chart of accounts, in GBP and EUR.
+- **[SecureGate Card](https://securegatecard.nordicbyte.co.uk/)** — A password manager you open by tapping an NFC card or key fob, or with your email and a master password.
+- **[Nordic Layers](https://layers.nordicbyte.co.uk/)** — A layered image editor that runs in the browser, and a REST API that runs the same edits from JSON.
+- **[Nordic Marks](https://marks.nordicbyte.co.uk/)** — A bookmark manager: links, articles and references in collections and tags.
+- **[ComingURL](https://comingurl.com/)** — A URL shortener: short links with custom paths, QR codes and click statistics.
+- **[NordicByte IoT](https://iot-platform.nordicbyte.co.uk/)** — A multi-protocol IoT platform with GIS maps: connect, manage and scale a fleet of devices.
+- **[CompraTrack](https://compratrack.nordicbyte.co.uk/)** — Price drops, pre-orders and parcels in one app, with an alert the moment a product is back in stock.
+- **[Llumi Cut](https://cut.nordicbyte.co.uk/)** — A video editing API: send photos, clips, audio and a JSON timeline, get back an MP4.
+- **[Rent a Mac](https://rentmac.nordicbyte.co.uk/)** — A virtual Mac in the cloud running Xcode 26, reachable from a Windows or Linux PC.
+- **[MoneyMaster AI](https://moneymasterai.nordicbyte.co.uk/)** — Personal finance for spending, saving and the family, with quick entry of an expense from a single sentence.
+- **[Nordic Share](https://share.nordicbyte.co.uk/)** — Send photos, videos and documents between nearby devices. No cable, no accounts, nothing to install on the phone.
+- **[NordicByte Arcade](https://arcade.nordicbyte.co.uk/)** — A portal of free HTML5 games you play straight in the browser, with Bruto Arena as the flagship.
+- **[NetGamble OS](https://netgamble.nordicbyte.co.uk/)** — A casino simulator played with 100% fictional money.
+- **[Talk](https://talk.nordicbyte.co.uk/)** — Messages, voice, video and screen sharing in one app, with a virtual PBX, call recordings and transcription, automations, and sign-in by email link with no password.
+- **[EventPilot](https://eventpilot.nordicbyte.co.uk/)** — Projects, tasks and documents for agile teams: boards, sprints and epics, a wiki, automation rules and git integration, with a Discord bot attached.
+- **[Mesh Messenger](https://meshmessengeroffline.nordicbyte.co.uk/)** — Offline messaging between nearby phones, with no internet and no servers. Android.
+- **[MeshByte](https://meshbyte.nordicbyte.co.uk/)** — Nordic Byte's remote access and device management service, built on open-source MeshCentral: remote desktop, terminal and file transfer.
 
 ## Private work
 
