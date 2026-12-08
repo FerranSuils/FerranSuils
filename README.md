@@ -3,7 +3,7 @@
 [![Profile views](https://komarev.com/ghpvc/?username=FerranSuils&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/FerranSuils)
 [![Followers](https://img.shields.io/github/followers/FerranSuils?label=Followers&style=social)](https://github.com/FerranSuils?tab=followers)
 
-**Senior Software Developer.** I build open-source projects — libraries, Raspberry Pi self-hosting, and tools in Python, TypeScript, JavaScript, and Shell. On GitHub I'm [FerranSuils](https://github.com/FerranSuils).
+**Senior Software Developer.** I take on every challenge that comes my way and turn my own ideas into working software, from libraries and tools to complete products, in Python, TypeScript, JavaScript, and Shell. On GitHub I'm [FerranSuils](https://github.com/FerranSuils).
 
 ## About me
 
