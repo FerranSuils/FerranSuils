@@ -9,7 +9,7 @@
 
 - **Currently:** Senior Software Developer
 - **Company:** [Nordic Byte LTD](https://nordicbyte.co.uk/)
-- **Interests:** Raspberry Pi self-hosting and networking, iconography and front-end, local voice and AI, and remote management
+- **Interests:** Every challenge that comes my way or that I set for myself. I keep building every idea I come up with.
 - **Contact:** [ferran@suils.es](mailto:ferran@suils.es) · [ferran.suils.es](https://ferran.suils.es)
 - **Open to new opportunities** (as marked on GitHub)
 
