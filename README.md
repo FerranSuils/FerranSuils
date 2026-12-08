@@ -40,7 +40,17 @@ My company, [Nordic Byte LTD](https://nordicbyte.co.uk/), is a UK software firm 
 
 ## Private work
 
-Alongside the public repositories on this profile, I maintain 100 private repositories. Most of that work is custom software, web and mobile apps, APIs, IoT, AI tooling, and operations — including product and infrastructure work for Nordic Byte. The main languages are Python, TypeScript, JavaScript, Dart and PHP, with additional use of Java, Go, Swift, C, C# and Shell.
+Alongside the public repositories on this profile, I maintain 100 private repositories. Together they cover most of what I have built:
+
+- **Business software:** custom ERPs, intranets, booking and ordering systems, customer portals, and accounting for UK and Spanish companies
+- **Products and SaaS:** scheduling, communications and PBX, project management, password management, finance, bookmarks, URL shortening, and file sharing
+- **Web, mobile and desktop apps:** browser apps, Android and iOS apps, icon libraries, and offline mesh messaging
+- **APIs and integrations:** REST APIs, image and video processing pipelines, third-party integrations, and cloud integration on AWS, Azure and Google Cloud
+- **IoT and infrastructure:** device platforms with GIS maps, remote access and device management, Raspberry Pi self-hosting and networking, virtual Macs in the cloud, and operations
+- **AI and voice:** local speech-to-text and text-to-speech, voice agents, AI coding and automation tooling, and AI features inside products
+- **Games and experiments:** HTML5 browser games, simulators, emulation, and reverse engineering
+
+The main languages are Python, TypeScript, JavaScript, Dart and PHP, with additional use of Java, Go, Swift, C, C# and Shell.
 
 ## Tech stack
 
